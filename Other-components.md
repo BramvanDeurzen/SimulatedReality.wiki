@@ -10,13 +10,13 @@ Gather the following components:
 
 ## Mechanical components:
 * 2x MGN12H: Linear rail guide - 600 mm
-* 1x MGN12H: Linear rail guide - 300 mm
+* 1x MGN12H: Linear rail guide - 400 mm
 * 3x MGN12H Carriage Block (if not included with the linear rail guide)
 * 2x T2.5 timing belt pulley
 * T2.5 timing belt - XX m
 
 ## Assembly components:
-* 2x T-slot frame - XXX mm
-* 2x T-slot frame - XXX mm
-* 2x T-slot frame - XXX mm
+* 2x T-slot frame - 700 mm - horizontal axis
+* 2x T-slot frame - 390 mm - vertical axis
+* 2x T-slot frame - 230 mm - feet
 * 8x L joint (or similar)
