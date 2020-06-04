@@ -24,6 +24,7 @@ The assembly of the platform consists of the following steps:
 5. Attach the timing belt to both axes, using the laser cut T2.5 mount.
 ### Wire the electronics
 1. Wire the electronics according to this scheme:
+[[https://github.com/BramvanDeurzen/SimulatedReality/blob/master/Images/platform_wiring_schematic.jpg|alt=The wiring schematic]]
 
 ### Attach the input panel
 1. Attach the laser cut 'input-panel' box to the input panel mount.
