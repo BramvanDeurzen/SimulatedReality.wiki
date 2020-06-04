@@ -16,7 +16,9 @@ Gather the following components:
 * T2.5 timing belt - XX m
 
 ## Assembly components:
-* 2x T-slot frame - 700 mm - horizontal axis
-* 2x T-slot frame - 390 mm - vertical axis
-* 2x T-slot frame - 230 mm - feet
+* 2x 20 mm x 20 mm T-slot frame - 700 mm - horizontal axis
+* 2x 20 mm x 20 mm T-slot frame - 390 mm - vertical axis
+* 2x 20 mm x 20 mm T-slot frame - 230 mm - feet
 * 8x L joint (or similar)
+* T-slot nuts
+* M3 bolts and nuts
